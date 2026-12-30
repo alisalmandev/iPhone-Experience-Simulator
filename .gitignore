@@ -7,4 +7,5 @@
 .cxx/
 **/build/
 *.apk
+!apk/*.apk
 *.aab
